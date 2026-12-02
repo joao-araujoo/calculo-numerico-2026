@@ -16,8 +16,7 @@ Simular a **difusão de velocidade** de um fluido entre duas placas paralelas (*
 
 O parâmetro que decide tudo é
 
-$$r = rac{
-u\,\Delta t}{\Delta y^2}$$
+$$r = \frac{\nu\,\Delta t}{\Delta y^2}$$
 
 e o esquema explícito só é estável se **r ≤ 0,5**.
 
