@@ -2,7 +2,7 @@
 
 # Atividade · Interpolação polinomial (Lagrange)
 
-![entrega](https://img.shields.io/badge/entrega-11%2F11%2F2026-0e7c86)
+![data](https://img.shields.io/badge/data-11%2F11%2F2026-0e7c86)
 ![dupla](https://img.shields.io/badge/dupla-Jo%C3%A3o%20%2B%20Rafael-7aa2ff)
 ![tema](https://img.shields.io/badge/tema-interpola%C3%A7%C3%A3o-c2410c)
 
@@ -10,7 +10,7 @@
 
 </div>
 
-Respostas à atividade explanatória da professora ([enunciado na aula 11](../../01-aulas/11_2026-11-11_atividade-explanatoria-interpolacao.ipynb)), com as 11 seções resolvidas:
+Atividade explanatória de interpolação polinomial, 11 seções ([enunciado](../../01-aulas/11_2026-11-11_atividade-explanatoria-interpolacao.ipynb)):
 
 - O polinômio que passa por (−2, 9), (−1, 4), (0, 1) e (1, 0) é $P(x) = x^2 - 2x + 1 = (x-1)^2$. O termo em $x^3$ que aparece no código é da ordem de 10⁻¹⁶, só arredondamento.
 - **GeoGebra** e **WolframAlpha** deram o mesmo resultado do Python: P(−1,5) = 6,25 e P(0,5) = 0,25.

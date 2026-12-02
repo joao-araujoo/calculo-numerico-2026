@@ -2,7 +2,7 @@
 
 # Atividade II · Estabilidade numérica e overflow
 
-![entrega](https://img.shields.io/badge/entrega-07%2F09%2F2026-0e7c86)
+![data](https://img.shields.io/badge/data-07%2F09%2F2026-0e7c86)
 ![dupla](https://img.shields.io/badge/dupla-Jo%C3%A3o%20%2B%20Rafael-7aa2ff)
 ![tema](https://img.shields.io/badge/tema-float32%20x%20float64-c2410c)
 
@@ -10,17 +10,17 @@
 
 </div>
 
-## O que foi pedido
+## Tema
 
-Simular a **difusão de velocidade** de um fluido entre duas placas paralelas (*H* = 0,01 m, ν = 10⁻⁴ m²/s, placa inferior a *U* = 1 m/s) com um esquema explícito, partindo da função `simular` dada pela professora, e investigar quando a simulação **explode** e quando aparece **overflow**.
+**Difusão de velocidade** de um fluido entre duas placas paralelas (*H* = 0,01 m, ν = 10⁻⁴ m²/s, placa inferior a *U* = 1 m/s) com esquema explícito: quando a simulação **explode** e quando aparece **overflow**.
 
-O parâmetro que decide tudo é
+Parâmetro de estabilidade:
 
 $$r = \frac{\nu\,\Delta t}{\Delta y^2}$$
 
 e o esquema explícito só é estável se **r ≤ 0,5**.
 
-## Como resolvemos
+## Etapas
 
 1. **Verificação da estabilidade**: com 21 pontos, Δ*t* = 0,001 s dá *r* = 0,4 (estável) e Δ*t* = 0,002 s dá *r* = 0,8 (instável).
 2. **Detecção de overflow**: quatro combinações (`float32`/`float64` × dois Δ*t*) com `np.errstate(over="raise")`.
@@ -29,7 +29,7 @@ e o esquema explícito só é estável se **r ≤ 0,5**.
 5. **Refinamento da malha**: de 21 para 41 pontos.
 6. **Perfil estacionário**: comparação com $u_{est}(y) = U\,(1 - y/H)$.
 
-## Resultados principais
+## Resultados
 
 | Caso | *r* | Resultado |
 |---|:-:|---|
@@ -61,7 +61,7 @@ e o esquema explícito só é estável se **r ≤ 0,5**.
 | Arquivo | Descrição |
 |---|---|
 | [`atividade-II.ipynb`](atividade-II.ipynb) | Notebook completo com as 7 seções e a conclusão |
-| [`img/`](img) | Gráficos extraídos do notebook |
+| [`img/`](img) | Gráficos do notebook |
 
 ---
 <sub>[← Atividade I](../01-erros-truncamento-arredondamento/README.md) · [🏠 Início](../../README.md) · [Próxima: Atividade III →](../03-metodos-para-raizes/README.md)</sub>

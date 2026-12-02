@@ -2,7 +2,7 @@
 
 # Animação da eliminação de Gauss
 
-![entrega](https://img.shields.io/badge/entrega-30%2F09%2F2026-0e7c86)
+![data](https://img.shields.io/badge/data-30%2F09%2F2026-0e7c86)
 ![dupla](https://img.shields.io/badge/dupla-Jo%C3%A3o%20%2B%20Rafael-7aa2ff)
 ![tema](https://img.shields.io/badge/tema-sistemas%20lineares-c2410c)
 

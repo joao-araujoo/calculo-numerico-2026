@@ -2,7 +2,7 @@
 
 # Atividade · Sistemas lineares e implementação numérica
 
-![entrega](https://img.shields.io/badge/entrega-05%2F10%2F2026-0e7c86)
+![data](https://img.shields.io/badge/data-05%2F10%2F2026-0e7c86)
 ![dupla](https://img.shields.io/badge/dupla-Jo%C3%A3o%20%2B%20Rafael-7aa2ff)
 ![tema](https://img.shields.io/badge/tema-elimina%C3%A7%C3%A3o%20de%20Gauss-c2410c)
 

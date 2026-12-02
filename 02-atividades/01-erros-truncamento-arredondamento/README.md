@@ -2,7 +2,7 @@
 
 # Atividade I · Erros de truncamento e arredondamento
 
-![entrega](https://img.shields.io/badge/entrega-26%2F08%20%E2%86%92%20vers%C3%A3o%20final%2031%2F08%2F2026-0e7c86)
+![data](https://img.shields.io/badge/data-26%2F08%20%E2%86%92%20vers%C3%A3o%20final%2031%2F08%2F2026-0e7c86)
 ![dupla](https://img.shields.io/badge/dupla-Jo%C3%A3o%20%2B%20Rafael-7aa2ff)
 ![tema](https://img.shields.io/badge/tema-erros%20computacionais-c2410c)
 
@@ -12,11 +12,11 @@
 
 </div>
 
-## O que foi pedido
+## Tema
 
-Investigar como **truncar** e **arredondar** um número afeta resultados em situações reais, medindo erro absoluto, relativo e percentual, e chegar até a escala nanométrica, onde a precisão da máquina (`float32` x `float64`) passa a importar. O enunciado está em [`enunciado-atividade-I.pdf`](enunciado-atividade-I.pdf).
+Efeito de **truncar** e **arredondar** em situações reais, com erros absoluto, relativo e percentual, da pressão arterial até a escala nanométrica, onde a precisão da máquina (`float32` x `float64`) passa a importar.
 
-## Como resolvemos
+## Partes
 
 | Parte | Conteúdo | Quem fez |
 |:-:|---|:-:|
@@ -29,9 +29,9 @@ Investigar como **truncar** e **arredondar** um número afeta resultados em situ
 | **E** | Quadro único de resultados (`quadro_resultados.png`, 1920 × 1200) | **João** |
 | GIF | Animação do nanocateter gerada por código (51 quadros) | Rafael |
 
-As funções de erro, a discussão dos gráficos e a conclusão foram feitas pelos dois.
+Em conjunto: funções de erro, discussão dos gráficos e conclusão.
 
-## Resultados principais
+## Resultados
 
 - **Arredondar nunca é pior que truncar** com o mesmo número de casas: o arredondamento erra no máximo meia unidade da última casa.
 - Na pressão arterial, arredondar para inteiros quase não mexe na média (erro de **0,017 %**), mas **destrói a variabilidade**. Uma estatística sobrevive à aproximação e a outra não.
@@ -54,10 +54,10 @@ As funções de erro, a discussão dos gráficos e a conclusão foram feitas pel
 | Arquivo | Descrição |
 |---|---|
 | [`atividade-I.ipynb`](atividade-I.ipynb) | Notebook completo (código, gráficos e discussão) |
-| [`enunciado-atividade-I.pdf`](enunciado-atividade-I.pdf) | Enunciado da professora |
+| [`enunciado-atividade-I.pdf`](enunciado-atividade-I.pdf) | Enunciado |
 | [`quadro_resultados.png`](quadro_resultados.png) | Quadro único de resultados (Parte E) |
 | [`nanocateter.gif`](nanocateter.gif) | Animação gerada pelo notebook |
-| [`img/`](img) | Gráficos extraídos do notebook para este README |
+| [`img/`](img) | Gráficos do notebook |
 
 ---
 <sub>[🏠 Início](../../README.md) · [Próxima: Atividade II →](../02-estabilidade-e-overflow/README.md)</sub>

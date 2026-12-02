@@ -29,7 +29,7 @@ Cada método foi implementado numa função independente e aplicado a quatro fun
 | [`tabela_resultados.csv`](tabela_resultados.csv) | Tabela gerada pelo notebook |
 | `*.gif` | Animações geradas pelo notebook (bisseção, Newton e secante) |
 
-O relatório da dupla também foi montado no [Mathcha](https://www.mathcha.io/editor/Kzz9piWBUm3TopWrPvcYDonvpfZY9vK1i444WD2). O notebook deste repositório foi reexecutado a partir do Colab original da dupla e reproduz os mesmos números.
+📄 Relatório: [Atividade III – Métodos para raízes (Mathcha)](https://www.mathcha.io/editor/Kzz9piWBUm3TopWrPvcYDonvpfZY9vK1i444WD2)
 
 ---
 <sub>[← Atividade II](../02-estabilidade-e-overflow/README.md) · [🏠 Início](../../README.md) · [Próxima: Animação de Gauss →](../04-animacao-eliminacao-gauss/README.md)</sub>

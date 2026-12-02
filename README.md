@@ -12,23 +12,10 @@
 </p>
 
 <p align="center">
-  <b>Todo o material computacional da disciplina de Cálculo Numérico em um só lugar:</b><br>
-  aulas do Colab, atividades, stencil de Python e literatura, organizados em ordem cronológica.
+  <b>Aulas do Colab · Atividades · Stencil de Python · Literatura</b>
 </p>
 
 ---
-
-## 📌 Sobre este repositório
-
-Este repositório é a entrega **"GitHub organizado com Minha literatura matemática"** da disciplina **Cálculo Numérico** (Unifesp, Instituto de Ciência e Tecnologia, 2º semestre de 2026, **turma noturno**), ministrada pela **Profa. Dra. Raquel Jahara Lobosco**.
-
-| O que foi pedido | Onde está |
-|---|---|
-| ✅ Todas as atividades computacionais | [`02-atividades/`](02-atividades): 8 atividades, uma pasta para cada |
-| ✅ Todas as aulas do Colab | [`01-aulas/`](01-aulas): 14 notebooks de aula, numerados por data |
-| ✅ Stencil de Python | [`00-stencil-python/`](00-stencil-python): o PDF entregue e um notebook que executa cada comando |
-| ✅ Tópico da literatura | [`03-literatura/`](03-literatura): *O Último Número*, de Augusto dos Anjos (PDF) |
-| ✅ Descritivo do GitHub | este README |
 
 <table align="center">
 <tr>
@@ -48,9 +35,7 @@ Este repositório é a entrega **"GitHub organizado com Minha literatura matemá
 4. [Aulas do Colab](#-aulas-do-colab)
 5. [Stencil de Python](#-stencil-de-python)
 6. [Minha literatura matemática](#-minha-literatura-matemática)
-7. [Estrutura do repositório](#-estrutura-do-repositório)
-8. [Como executar](#-como-executar)
-9. [Créditos](#-créditos)
+7. [Créditos](#-créditos)
 
 ## 📅 Linha do tempo
 
@@ -66,12 +51,10 @@ timeline
     section Novembro
         Interpolação e integração : 04/11 SOR : 09/11 Cholesky : 11/11 Lagrange + atividade : 16/11 Splines : 18/11 Erros de interpolação : 23/11 Integração numérica
     section Dezembro
-        Entrega final : 09/12 GitHub organizado + literatura
+        Fechamento : 09/12 GitHub organizado + literatura
 ```
 
 ## 🎬 Galeria
-
-Todas as animações abaixo foram geradas por código nas atividades.
 
 <table>
 <tr>
@@ -87,8 +70,6 @@ Todas as animações abaixo foram geradas por código nas atividades.
 
 ## 📚 Atividades
 
-Cada pasta tem o notebook, as figuras e um README curto com os resultados. O botão do Colab abre o notebook direto deste repositório.
-
 | # | Data | Atividade | O que tem dentro | Feita | Abrir |
 |:-:|:-:|---|---|:-:|:-:|
 | 01 | 26/08 → 31/08 | [**Erros de truncamento e arredondamento**](02-atividades/01-erros-truncamento-arredondamento) | erros absoluto, relativo e percentual · pressão arterial · Hagen–Poiseuille · nanocateter · `float32` x `float64` · quadro de resultados + GIF | dupla | [<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab">](https://colab.research.google.com/github/joao-araujoo/calculo-numerico-2026/blob/main/02-atividades/01-erros-truncamento-arredondamento/atividade-I.ipynb) |
@@ -101,7 +82,7 @@ Cada pasta tem o notebook, as figuras e um README curto com os resultados. O bot
 | 08 | 18/11 | [**Erros em métodos de interpolação**](02-atividades/08-erros-de-interpolacao) | barra aquecida · Lagrange x splines · nós de Chebyshev · custo · sensores com ruído | dupla | [<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab">](https://colab.research.google.com/github/joao-araujoo/calculo-numerico-2026/blob/main/02-atividades/08-erros-de-interpolacao/erros-de-interpolacao.ipynb) |
 
 <details>
-<summary><b>Destaques de cada atividade</b> (clique para abrir)</summary>
+<summary><b>Destaques das atividades</b></summary>
 <br>
 
 <table>
@@ -120,11 +101,7 @@ Cada pasta tem o notebook, as figuras e um README curto com os resultados. O bot
 
 </details>
 
-> **Avaliações presenciais.** Os testes e as atividades impressas foram feitos em papel, em sala, e não têm material digital para colocar aqui.
-
 ## 🎓 Aulas do Colab
-
-Notebooks usados em aula, publicados pela professora em [rjlobosco/unifesp](https://github.com/rjlobosco/unifesp). Eles foram renomeados com número e data para ficarem em ordem cronológica. A data é a de publicação, que coincide com o dia da aula.
 
 | # | Data | Aula | Abrir |
 |:-:|:-:|---|:-:|
@@ -143,16 +120,12 @@ Notebooks usados em aula, publicados pela professora em [rjlobosco/unifesp](http
 | 13 | 18/11 | [Tarefa investigativa: erros em interpolação](01-aulas/13_2026-11-18_tarefa-erros-de-interpolacao.ipynb) · enunciado da atividade 08 | [<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab">](https://colab.research.google.com/github/joao-araujoo/calculo-numerico-2026/blob/main/01-aulas/13_2026-11-18_tarefa-erros-de-interpolacao.ipynb) |
 | 14 | 23/11 | [Integração numérica: ponto médio, trapézios, Simpson e Richardson](01-aulas/14_2026-11-23_integracao-numerica.ipynb) | [<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab">](https://colab.research.google.com/github/joao-araujoo/calculo-numerico-2026/blob/main/01-aulas/14_2026-11-23_integracao-numerica.ipynb) |
 
-<sub>O repositório da professora tem duas cópias idênticas do notebook de ponto fixo (`Aula_5` e `Aula_7`), e aqui ficou só uma.</sub>
-
 ## 🐍 Stencil de Python
 
-Folha-resumo **"Comandos Básicos em Python"**, entregue em **19/08/2026**. Ela reúne, em uma tabela, os comandos usados na disciplina: básico, operadores, estruturas de controle, listas, funções, gráficos, `math`, NumPy, álgebra linear, erros e aproximações e trechos dos métodos numéricos.
-
-| Arquivo | |
-|---|---|
-| 📄 [`comandos-basicos-em-python.pdf`](00-stencil-python/comandos-basicos-em-python.pdf) | o stencil entregue |
-| 📓 [`stencil-na-pratica.ipynb`](00-stencil-python/stencil-na-pratica.ipynb) [<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab">](https://colab.research.google.com/github/joao-araujoo/calculo-numerico-2026/blob/main/00-stencil-python/stencil-na-pratica.ipynb) | executa cada linha do stencil, seção por seção, e fecha com bisseção, Newton, trapézio e diferenças finitas em $x^2 - 2$ |
+| Data | Arquivo | Conteúdo |
+|:-:|---|---|
+| 19/08 | 📄 [**Comandos Básicos em Python**](00-stencil-python/comandos-basicos-em-python.pdf) | básico · operadores · estruturas de controle · listas · funções · gráficos · `math` · NumPy · álgebra linear · erros e aproximações · métodos numéricos |
+| | 📓 [**Stencil na prática**](00-stencil-python/stencil-na-pratica.ipynb) [<img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab">](https://colab.research.google.com/github/joao-araujoo/calculo-numerico-2026/blob/main/00-stencil-python/stencil-na-pratica.ipynb) | os comandos do stencil executados, com bisseção, Newton, trapézio e diferenças finitas em $x^2 - 2$ |
 
 ## 📜 Minha literatura matemática
 
@@ -181,50 +154,14 @@ Não te abandono mais! Morro contigo!"
 
 📄 **[Abrir o PDF do poema](03-literatura/o-ultimo-numero-augusto-dos-anjos.pdf)**
 
-<sub>Augusto dos Anjos, <i>Eu e outras poesias</i>. Obra em domínio público.</sub>
+<sub><b>Fonte:</b> ANJOS, Augusto dos. <i>Eu e outras poesias</i>. 42. ed. Rio de Janeiro: Civilização Brasileira, 1998.</sub>
 
 </div>
 
-## 📁 Estrutura do repositório
-
-```text
-calculo-numerico-2026/
-├── 00-stencil-python/
-│   ├── comandos-basicos-em-python.pdf
-│   └── stencil-na-pratica.ipynb
-├── 01-aulas/                                  14 notebooks: NN_AAAA-MM-DD_tema.ipynb
-├── 02-atividades/
-│   ├── 01-erros-truncamento-arredondamento/   notebook · enunciado · quadro · GIF
-│   ├── 02-estabilidade-e-overflow/
-│   ├── 03-metodos-para-raizes/                notebook · 3 GIFs · tabela CSV
-│   ├── 04-animacao-eliminacao-gauss/          script · GIF
-│   ├── 05-sistemas-lineares/
-│   ├── 06-gauss-seidel/                       notebook · PDF da entrega
-│   ├── 07-interpolacao-polinomial/
-│   └── 08-erros-de-interpolacao/
-├── 03-literatura/
-│   └── o-ultimo-numero-augusto-dos-anjos.pdf
-├── assets/banner.svg
-└── requirements.txt
-```
-
-## 🚀 Como executar
-
-**No navegador:** clique em qualquer botão <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Colab" height="16"> deste README.
-
-**Localmente:**
-
-```bash
-git clone https://github.com/joao-araujoo/calculo-numerico-2026.git
-cd calculo-numerico-2026
-pip install -r requirements.txt
-jupyter notebook
-```
-
 ## 🤝 Créditos
 
-- **Aluno:** João Pedro Araujo Costa · Unifesp ICT · turma noturno
-- **Professora:** Profa. Dra. Raquel Jahara Lobosco. Os notebooks de [`01-aulas/`](01-aulas) são material de aula dela ([rjlobosco/unifesp](https://github.com/rjlobosco/unifesp)).
-- **Dupla nas atividades:** Rafael Augusto Guimarães da Silva ([@rafael-guimaraes](https://github.com/rafael-guimaraes)). A atividade de Gauss–Seidel foi individual.
-- **Histórico das entregas:** os links enviados no Classroom durante o semestre apontam para o repositório da dupla, [joao-araujoo/calculo-numerico](https://github.com/joao-araujoo/calculo-numerico), que continua igual. Este repositório reúne e organiza o mesmo material.
-- **Literatura:** *O Último Número*, de Augusto dos Anjos (1884–1914), em *Eu e outras poesias*.
+| | |
+|---|---|
+| **Aluno** | João Pedro Araujo Costa · Unifesp ICT · turma noturno |
+| **Professora** | Profa. Dra. Raquel Jahara Lobosco · aulas em [rjlobosco/unifesp](https://github.com/rjlobosco/unifesp) |
+| **Dupla** | Rafael Augusto Guimarães da Silva |

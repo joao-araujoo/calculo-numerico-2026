@@ -2,7 +2,7 @@
 
 # Atividade · Método de Gauss–Seidel
 
-![entrega](https://img.shields.io/badge/entrega-19%2F10%2F2026-0e7c86)
+![data](https://img.shields.io/badge/data-19%2F10%2F2026-0e7c86)
 ![individual](https://img.shields.io/badge/individual-Jo%C3%A3o-7aa2ff)
 ![tema](https://img.shields.io/badge/tema-m%C3%A9todos%20iterativos-c2410c)
 
@@ -14,7 +14,7 @@ Resolução do sistema
 
 $$\begin{cases} 10x - y + 2z = 6 \\ -x + 11y - z = 22 \\ 2x - y + 10z = -10 \end{cases}$$
 
-com $\mathbf{x}^{(0)} = (0,0,0)$ e critério de parada $\|\mathbf{x}^{(k)} - \mathbf{x}^{(k-1)}\|_\infty < 10^{-5}$. As questões 1 a 4 foram feitas à mão e as questões 5 a 7 no Colab. A entrega em PDF, com fotos da resolução manual e prints do código, está em [`entrega-gauss-seidel.pdf`](entrega-gauss-seidel.pdf).
+com $\mathbf{x}^{(0)} = (0,0,0)$ e critério de parada $\|\mathbf{x}^{(k)} - \mathbf{x}^{(k-1)}\|_\infty < 10^{-5}$. Questões 1 a 4 à mão e 5 a 7 no Colab · 📄 [`entrega-gauss-seidel.pdf`](entrega-gauss-seidel.pdf)
 
 | *k* | *x* | *y* | *z* | erro |
 |:-:|:-:|:-:|:-:|:-:|
