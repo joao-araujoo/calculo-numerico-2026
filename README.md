@@ -156,12 +156,10 @@ Folha-resumo **"Comandos Básicos em Python"**, entregue em **19/08/2026**. Ela 
 
 ## 📜 Minha literatura matemática
 
-<table>
-<tr>
-<td width="55%">
+<div align="center">
 
-**O Último Número**
-*Augusto dos Anjos*
+### O Último Número
+<i>Augusto dos Anjos</i>
 
 Hora da minha morte. Hirta, ao meu lado,<br>
 A Idéia estertorava-se... No fundo<br>
@@ -181,16 +179,11 @@ Pois que a minha ontogênica Grandeza<br>
 Nunca vibrou em tua língua presa,<br>
 Não te abandono mais! Morro contigo!"
 
-</td>
-<td width="45%" align="center">
-
 📄 **[Abrir o PDF do poema](03-literatura/o-ultimo-numero-augusto-dos-anjos.pdf)**
 
-<sub>Augusto dos Anjos, <i>Eu e outras poesias</i>.<br>Obra em domínio público.</sub>
+<sub>Augusto dos Anjos, <i>Eu e outras poesias</i>. Obra em domínio público.</sub>
 
-</td>
-</tr>
-</table>
+</div>
 
 ## 📁 Estrutura do repositório
 
