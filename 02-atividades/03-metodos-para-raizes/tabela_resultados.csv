@@ -1,0 +1,13 @@
+Função,Método,Valores iniciais,Raiz aproximada,|f(x)| final,Iterações/resultado
+f1(x) = x^2 - 2,Bisseção,"[1, 2]",1.41421366,2.69e-07,21 — convergiu
+f1(x) = x^2 - 2,Newton,x0 = 1.5,1.41421356,4.44e-16,4 — convergiu
+f1(x) = x^2 - 2,Secante,"(1, 2)",1.41421356,8.88e-16,6 — convergiu
+f2(x) = x^3 - x - 2,Bisseção,"[1, 2]",1.52137971,1.45e-08,22 — convergiu
+f2(x) = x^3 - x - 2,Newton,x0 = 1.5,1.52137971,4.53e-14,3 — convergiu
+f2(x) = x^3 - x - 2,Secante,"(1, 2)",1.52137971,1.84e-14,7 — convergiu
+f3(x) = e^(-x) - x,Bisseção,"[0, 1]",0.56714344,2.35e-07,20 — convergiu
+f3(x) = e^(-x) - x,Newton,x0 = 0.5,0.56714329,4.44e-15,3 — convergiu
+f3(x) = e^(-x) - x,Secante,"(0, 1)",0.56714329,1.24e-13,5 — convergiu
+f4(x) = x^3 - 2x + 2,Bisseção,"[-2, -1]",-1.76929235,2.55e-09,21 — convergiu
+f4(x) = x^3 - 2x + 2,Newton,x0 = -2,-1.76929235,5.05e-13,4 — convergiu
+f4(x) = x^3 - 2x + 2,Secante,"(-2, -1)",-1.76929235,1.64e-11,7 — convergiu
