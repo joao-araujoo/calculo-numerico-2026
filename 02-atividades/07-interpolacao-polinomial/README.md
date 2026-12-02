@@ -13,8 +13,8 @@
 Respostas à atividade explanatória da professora ([enunciado na aula 11](../../01-aulas/11_2026-11-11_atividade-explanatoria-interpolacao.ipynb)), com as 11 seções resolvidas:
 
 - O polinômio que passa por (−2, 9), (−1, 4), (0, 1) e (1, 0) é $P(x) = x^2 - 2x + 1 = (x-1)^2$. O termo em $x^3$ que aparece no código é da ordem de 10⁻¹⁶, só arredondamento.
-- **GeoGebra** e **WolframAlpha** deram o mesmo resultado do Python: $P(-1{,}5) = 6{,}25$ e $P(0{,}5) = 0{,}25$.
-- Para os dados de medição, a interpolação dá $P(1{,}5) \approx 2{,}3125$. Somando 0,5 a uma única medição, a estimativa vai para 2,59375 e a curva muda **em quase todo o intervalo**.
+- **GeoGebra** e **WolframAlpha** deram o mesmo resultado do Python: P(−1,5) = 6,25 e P(0,5) = 0,25.
+- Para os dados de medição, a interpolação dá P(1,5) ≈ 2,3125. Somando 0,5 a uma única medição, a estimativa vai para 2,59375 e a curva muda **em quase todo o intervalo**.
 - Fenômeno de Runge: com 15 nós igualmente espaçados o polinômio passa por todos os pontos, mas oscila muito perto das pontas.
 
 <table>
