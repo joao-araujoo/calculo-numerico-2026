@@ -160,8 +160,6 @@ Não te abandono mais! Morro contigo!"
 
 ## 🤝 Créditos
 
-| | |
-|---|---|
-| **Aluno** | João Pedro Araujo Costa · Unifesp ICT · turma noturno |
-| **Professora** | Profa. Dra. Raquel Jahara Lobosco · aulas em [rjlobosco/unifesp](https://github.com/rjlobosco/unifesp) |
-| **Dupla** | Rafael Augusto Guimarães da Silva |
+- **Aluno:** João Pedro Araujo Costa · Unifesp ICT · turma noturno
+- **Professora:** Profa. Dra. Raquel Jahara Lobosco · aulas em [rjlobosco/unifesp](https://github.com/rjlobosco/unifesp)
+- **Dupla:** Rafael Augusto Guimarães da Silva
